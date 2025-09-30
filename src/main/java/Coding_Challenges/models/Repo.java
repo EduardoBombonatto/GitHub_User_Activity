@@ -1,5 +1,8 @@
 package Coding_Challenges.models;
 
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+
+@JsonIgnoreProperties(ignoreUnknown = true)
 public class Repo {
     private Long id;
     private String name;

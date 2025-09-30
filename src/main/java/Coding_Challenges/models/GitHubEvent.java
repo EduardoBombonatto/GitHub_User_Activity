@@ -1,9 +1,11 @@
 package Coding_Challenges.models;
 
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonProperty;
 
 import java.util.Map;
 
+@JsonIgnoreProperties(ignoreUnknown = true)
 public class GitHubEvent {
     private Long id;
     private String type;
