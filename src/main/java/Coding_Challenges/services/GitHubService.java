@@ -1,4 +1,4 @@
-package Coding_Challenges.service;
+package Coding_Challenges.services;
 
 import Coding_Challenges.models.GitHubEvent;
 import com.fasterxml.jackson.databind.ObjectMapper;

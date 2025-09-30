@@ -1,7 +1,7 @@
 package Coding_Challenges;
 
 import Coding_Challenges.models.GitHubEvent;
-import Coding_Challenges.service.GitHubService;
+import Coding_Challenges.services.GitHubService;
 
 import java.util.List;
 
